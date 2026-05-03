@@ -1,0 +1,842 @@
+#EXTM3U
+
+# --- SECCIÓN ARGENTINA ---
+
+#EXTINF:-1 tvg-name="AR TNT SPORTS ARG." group-title="Argentina",AR TNT SPORTS ARG.
+http://104.250.145.6/livehttpplay?channel_id=16512
+
+#EXTINF:-1 tvg-name="AR NT ARGENTINA HD" group-title="Argentina",AR NT ARGENTINA HD
+http://104.250.145.6/livehttpplay?channel_id=16510
+
+#EXTINF:-1 tvg-name="AR TNT SPORTS HD AR" group-title="Argentina",AR TNT SPORTS HD AR
+http://104.250.128.34/livehttpplay?channel_id=23702
+
+#EXTINF:-1 tvg-name="AR ESPN HD ARGENTINA" group-title="Argentina",AR ESPN HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23710
+
+#EXTINF:-1 tvg-name="AR America TV Arg HD" group-title="Argentina",AR America TV Arg HD
+http://104.250.128.34/livehttpplay?channel_id=23606
+
+#EXTINF:-1 tvg-name="AR FOX SPORTS 2 HD ARG" group-title="Argentina",AR FOX SPORTS 2 HD ARG
+http://104.250.128.34/livehttpplay?channel_id=23701
+
+#EXTINF:-1 tvg-name="AR FOX SPORTS 3 HD ARG" group-title="Argentina",AR FOX SPORTS 3 HD ARG
+http://104.250.128.34/livehttpplay?channel_id=23703
+
+#EXTINF:-1 tvg-name="AR ESPN HD 2 ARGENTINA" group-title="Argentina",AR ESPN HD 2 ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23709
+
+#EXTINF:-1 tvg-name="AR ARTOON NETWORK ARG" group-title="Argentina",AR ARTOON NETWORK ARG
+http://104.250.145.6/livehttpplay?channel_id=16507
+
+#EXTINF:-1 tvg-name="AR ESPN 3 HD ARGENTINA" group-title="Argentina",AR ESPN 3 HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23711
+
+#EXTINF:-1 tvg-name="AR SPACE ARG." group-title="Argentina",AR SPACE ARG.
+http://104.250.145.6/livehttpplay?channel_id=16508
+
+#EXTINF:-1 tvg-name="AR TN TODO NOTICIAS HD" group-title="Argentina",AR TN TODO NOTICIAS HD
+http://104.250.145.6/livehttpplay?channel_id=16526
+
+#EXTINF:-1 tvg-name="AR TNT SERIES ARGENTINA" group-title="Argentina",AR TNT SERIES ARGENTINA
+http://104.250.145.6/livehttpplay?channel_id=16551
+
+#EXTINF:-1 tvg-name="AR CANAL 10 HD ARGENTINA" group-title="Argentina",AR CANAL 10 HD ARGENTINA
+http://104.250.145.6/livehttpplay?channel_id=16540
+
+#EXTINF:-1 tvg-name="AR FOX SPORTS HD ARGENTINA" group-title="Argentina",AR FOX SPORTS HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23713
+
+#EXTINF:-1 tvg-name="AR FOX SPORTS 3 HD ARGENTINA" group-title="Argentina",AR FOX SPORTS 3 HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23516
+
+#EXTINF:-1 tvg-name="AR AMERICA TV HD ARGENTINA" group-title="Argentina",AR AMERICA TV HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23712
+
+#EXTINF:-1 tvg-name="AR FOX SPORTS 2 HD ARGENTINA" group-title="Argentina",AR FOX SPORTS 2 HD ARGENTINA
+http://104.250.128.34/livehttpplay?channel_id=23508
+
+# --- RESTO DE CANALES ---
+
+#EXTINF:-1 tvg-name="MULTIPREMIER HD" group-title="General",MULTIPREMIER HD
+http://104.250.145.76/livehttpplay?channel_id=23351
+
+#EXTINF:-1 tvg-name="STAR CHANNEL HD" group-title="General",STAR CHANNEL HD
+http://104.250.145.76/livehttpplay?channel_id=23305
+
+#EXTINF:-1 tvg-name="Discovery HH HD" group-title="Documentales",Discovery HH HD
+http://104.250.145.76/livehttpplay?channel_id=23317
+
+#EXTINF:-1 tvg-name="ESPN4 HD CENTRAL" group-title="Deportes",ESPN4 HD CENTRAL
+http://104.250.145.76/livehttpplay?channel_id=23340
+
+#EXTINF:-1 tvg-name="SONY HD CENTRA" group-title="General",SONY HD CENTRA
+http://104.250.145.76/livehttpplay?channel_id=23307
+
+#EXTINF:-1 tvg-name="FOXSPORTS 3 HD" group-title="Deportes",FOXSPORTS 3 HD
+http://104.250.145.6/livehttpplay?channel_id=23250
+
+#EXTINF:-1 tvg-name="TLC DISCOVERY HD" group-title="Documentales",TLC DISCOVERY HD
+http://104.250.145.76/livehttpplay?channel_id=23319
+
+#EXTINF:-1 tvg-name="Adult Swim HD" group-title="General",Adult Swim HD
+http://104.250.128.34/livehttpplay?channel_id=23630
+
+#EXTINF:-1 tvg-name="FX CENTRAL HD" group-title="General",FX CENTRAL HD
+http://104.250.145.76/livehttpplay?channel_id=23312
+
+#EXTINF:-1 tvg-name="HBO FAMILY HD" group-title="Peliculas",HBO FAMILY HD
+http://104.250.145.76/livehttpplay?channel_id=23358
+
+#EXTINF:-1 tvg-name="HBO MUNDI HD" group-title="Peliculas",HBO MUNDI HD
+http://104.250.145.76/livehttpplay?channel_id=23361
+
+#EXTINF:-1 tvg-name="ESPN 1 BO HD" group-title="Deportes",ESPN 1 BO HD
+http://104.250.128.34/livehttpplay?channel_id=23629
+
+#EXTINF:-1 tvg-name="CNN CHILE HD" group-title="Noticias",CNN CHILE HD
+http://104.250.128.34/livehttpplay?channel_id=23557
+
+#EXTINF:-1 tvg-name="Discovery Turbo HD" group-title="Documentales",Discovery Turbo HD
+http://104.250.145.76/livehttpplay?channel_id=23345
+
+#EXTINF:-1 tvg-name="Discovery World HD" group-title="Documentales",Discovery World HD
+http://104.250.145.76/livehttpplay?channel_id=23318
+
+#EXTINF:-1 tvg-name="Discovery HD" group-title="Documentales",Discovery HD
+http://104.250.145.76/livehttpplay?channel_id=23332
+
+#EXTINF:-1 tvg-name="TVn CHILE" group-title="General",TVn CHILE
+http://104.250.145.6/livehttpplay?channel_id=16562
+
+#EXTINF:-1 tvg-name="Discovery H&H SUR HD" group-title="Documentales",Discovery H&H SUR HD
+http://104.250.128.34/livehttpplay?channel_id=23661
+
+#EXTINF:-1 tvg-name="TVN Panama" group-title="General",TVN Panama
+http://104.250.128.34/livehttpplay?channel_id=23657
+
+#EXTINF:-1 tvg-name="ESPN 4 HD" group-title="Deportes",ESPN 4 HD
+http://104.250.128.34/livehttpplay?channel_id=23503
+
+#EXTINF:-1 tvg-name="AMC BO HD" group-title="Peliculas",AMC BO HD
+http://104.250.128.34/livehttpplay?channel_id=23627
+
+#EXTINF:-1 tvg-name="TNT HD" group-title="Peliculas",TNT HD
+http://104.250.145.76/livehttpplay?channel_id=23348
+
+#EXTINF:-1 tvg-name="NBA HD" group-title="Deportes",NBA HD
+http://104.250.145.76/livehttpplay?channel_id=23346
+
+#EXTINF:-1 tvg-name="TVN HD" group-title="General",TVN HD
+http://104.250.128.34/livehttpplay?channel_id=23616
+
+#EXTINF:-1 tvg-name="AXN HD" group-title="General",AXN HD
+http://104.250.145.76/livehttpplay?channel_id=23311
+
+#EXTINF:-1 tvg-name="HBO HD" group-title="Peliculas",HBO HD
+http://104.250.145.76/livehttpplay?channel_id=23356
+
+#EXTINF:-1 tvg-name="USA HD" group-title="General",USA HD
+http://104.250.145.76/livehttpplay?channel_id=23314
+
+#EXTINF:-1 tvg-name="MC HD" group-title="General",MC HD
+http://104.250.145.76/livehttpplay?channel_id=23349
+
+#EXTINF:-1 tvg-name="WB HD" group-title="General",WB HD
+http://104.250.145.76/livehttpplay?channel_id=23308
+
+#EXTINF:-1 tvg-name="DIRECTV SPORTS COLOMBIA HD" group-title="Deportes",DIRECTV SPORTS COLOMBIA HD
+http://104.250.128.34/livehttpplay?channel_id=23537
+
+#EXTINF:-1 tvg-name="Investigation Discovery (ID)" group-title="Documentales",Investigation Discovery (ID)
+http://104.250.145.76/livehttpplay?channel_id=23316
+
+#EXTINF:-1 tvg-name="ESPN PRIMIUM HD" group-title="Deportes",ESPN PRIMIUM HD
+http://104.250.128.34/livehttpplay?channel_id=23700
+
+#EXTINF:-1 tvg-name="RCN HD COLOMBIA" group-title="General",RCN HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23515
+
+#EXTINF:-1 tvg-name="ECUADOR INT. SD" group-title="General",ECUADOR INT. SD
+http://104.250.145.6/livehttpplay?channel_id=23257
+
+#EXTINF:-1 tvg-name="TELEUNIVERSO HD" group-title="General",TELEUNIVERSO HD
+http://104.250.145.6/livehttpplay?channel_id=23255
+
+#EXTINF:-1 tvg-name="FOXSPORTS 2 HD" group-title="Deportes",FOXSPORTS 2 HD
+http://104.250.145.6/livehttpplay?channel_id=23249
+
+#EXTINF:-1 tvg-name="EXCELSIOR TV HD" group-title="General",EXCELSIOR TV HD
+http://104.250.145.6/livehttpplay?channel_id=23240
+
+#EXTINF:-1 tvg-name="Claro Sports HD" group-title="Deportes",Claro Sports HD
+http://104.250.128.34/livehttpplay?channel_id=23655
+
+#EXTINF:-1 tvg-name="SONY MOVIES HD" group-title="Peliculas",SONY MOVIES HD
+http://104.250.145.6/livehttpplay?channel_id=23205
+
+#EXTINF:-1 tvg-name="FOOD NETWORK HD" group-title="General",FOOD NETWORK HD
+http://104.250.128.34/livehttpplay?channel_id=23546
+
+#EXTINF:-1 tvg-name="CINEMEXICANO SD" group-title="Peliculas",CINEMEXICANO SD
+http://104.250.145.6/livehttpplay?channel_id=23229
+
+#EXTINF:-1 tvg-name="TRACE SPORTS HD" group-title="Deportes",TRACE SPORTS HD
+http://104.250.145.76/livehttpplay?channel_id=23341
+
+#EXTINF:-1 tvg-name="ESPN CENTRAL HD" group-title="Deportes",ESPN CENTRAL HD
+http://104.250.145.76/livehttpplay?channel_id=23342
+
+#EXTINF:-1 tvg-name="GUATEVISION HD" group-title="General",GUATEVISION HD
+http://104.250.145.6/livehttpplay?channel_id=23225
+
+#EXTINF:-1 tvg-name="CLARO CINEMA HD" group-title="Peliculas",CLARO CINEMA HD
+http://104.250.145.6/livehttpplay?channel_id=23223
+
+#EXTINF:-1 tvg-name="LOVE NATURE HD" group-title="Documentales",LOVE NATURE HD
+http://104.250.128.34/livehttpplay?channel_id=23555
+
+#EXTINF:-1 tvg-name="ESPN HD COLOMBIA" group-title="Deportes",ESPN HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23531
+
+#EXTINF:-1 tvg-name="ESPN2 HD CHILE" group-title="Deportes",ESPN2 HD CHILE
+http://104.250.128.34/livehttpplay?channel_id=23560
+
+#EXTINF:-1 tvg-name="PACE SURAMÉRICA" group-title="General",PACE SURAMÉRICA
+http://104.250.145.6/livehttpplay?channel_id=16509
+
+#EXTINF:-1 tvg-name="GOL TV ECUADOR" group-title="Deportes",GOL TV ECUADOR
+http://104.250.128.34/livehttpplay?channel_id=23556
+
+#EXTINF:-1 tvg-name="TyC NACIONAL HD" group-title="Deportes",TyC NACIONAL HD
+http://104.250.145.6/livehttpplay?channel_id=16525
+
+#EXTINF:-1 tvg-name="SPORTSMAX 2 HD" group-title="Deportes",SPORTSMAX 2 HD
+http://104.250.145.6/livehttpplay?channel_id=16514
+
+#EXTINF:-1 tvg-name="RACE SPORTS HD" group-title="Deportes",RACE SPORTS HD
+http://104.250.145.6/livehttpplay?channel_id=16503
+
+#EXTINF:-1 tvg-name="RCN NOVELAS SD" group-title="General",RCN NOVELAS SD
+http://104.250.128.34/livehttpplay?channel_id=23528
+
+#EXTINF:-1 tvg-name="CANAL 2 HD ESA" group-title="General",CANAL 2 HD ESA
+http://104.250.128.34/livehttpplay?channel_id=23731
+
+#EXTINF:-1 tvg-name="CANAL 6 HD ESA" group-title="General",CANAL 6 HD ESA
+http://104.250.128.34/livehttpplay?channel_id=23730
+
+#EXTINF:-1 tvg-name="T8N NICARAGUA" group-title="General",T8N NICARAGUA
+http://104.250.145.6/livehttpplay?channel_id=16536
+
+#EXTINF:-1 tvg-name="CANAL 4 HD ESA" group-title="General",CANAL 4 HD ESA
+http://104.250.128.34/livehttpplay?channel_id=23729
+
+#EXTINF:-1 tvg-name="TNT CHILE/PERU" group-title="Peliculas",TNT CHILE/PERU
+http://104.250.145.6/livehttpplay?channel_id=16546
+
+#EXTINF:-1 tvg-name="NICK NORTE SD" group-title="Infantil",NICK NORTE SD
+http://104.250.145.6/livehttpplay?channel_id=16552
+
+#EXTINF:-1 tvg-name="NICK CENTRAL SD" group-title="Infantil",NICK CENTRAL SD
+http://104.250.145.6/livehttpplay?channel_id=16554
+
+#EXTINF:-1 tvg-name="HBO EXTREME HD" group-title="Peliculas",HBO EXTREME HD
+http://104.250.145.76/livehttpplay?channel_id=23363
+
+#EXTINF:-1 tvg-name="SPACE HD CENTRAL" group-title="General",SPACE HD CENTRAL
+http://104.250.145.76/livehttpplay?channel_id=23313
+
+#EXTINF:-1 tvg-name="CANAL 11 CR SD" group-title="General",CANAL 11 CR SD
+http://104.250.128.34/livehttpplay?channel_id=23647
+
+#EXTINF:-1 tvg-name="TELETICA 7 CR HD" group-title="General",TELETICA 7 CR HD
+http://104.250.128.34/livehttpplay?channel_id=23654
+
+#EXTINF:-1 tvg-name="TVC DEPORTES HD" group-title="Deportes",TVC DEPORTES HD
+http://104.250.145.6/livehttpplay?channel_id=23234
+
+#EXTINF:-1 tvg-name="Animal planet HD" group-title="Documentales",Animal planet HD
+http://104.250.145.76/livehttpplay?channel_id=23335
+
+#EXTINF:-1 tvg-name="TIGO SPORTS 3 HD" group-title="Deportes",TIGO SPORTS 3 HD
+http://104.250.128.34/livehttpplay?channel_id=23602
+
+#EXTINF:-1 tvg-name="TIGO SPORTS 2 HD" group-title="Deportes",TIGO SPORTS 2 HD
+http://104.250.128.34/livehttpplay?channel_id=23601
+
+#EXTINF:-1 tvg-name="NFL NETWORK HD" group-title="Deportes",NFL NETWORK HD
+http://104.250.145.76/livehttpplay?channel_id=23347
+
+#EXTINF:-1 tvg-name="MULTIMEDIOS USA" group-title="General",MULTIMEDIOS USA
+http://104.250.145.6/livehttpplay?channel_id=23218
+
+#EXTINF:-1 tvg-name="HBO SIGNATURE HD" group-title="Peliculas",HBO SIGNATURE HD
+http://104.250.145.76/livehttpplay?channel_id=23360
+
+#EXTINF:-1 tvg-name="14 ZEE LIVING HD" group-title="General",14 ZEE LIVING HD
+http://104.250.145.6/livehttpplay?channel_id=23207
+
+#EXTINF:-1 tvg-name="FIGHT NETWORK HD" group-title="Deportes",FIGHT NETWORK HD
+http://104.250.145.6/livehttpplay?channel_id=23215
+
+#EXTINF:-1 tvg-name="MILITAR HISTORY" group-title="Documentales",MILITAR HISTORY
+http://104.250.145.6/livehttpplay?channel_id=23213
+
+#EXTINF:-1 tvg-name="ESPN EXTRA HD" group-title="Deportes",ESPN EXTRA HD
+http://104.250.128.34/livehttpplay?channel_id=23505
+
+#EXTINF:-1 tvg-name="ESPN 2 HD CENTRAL" group-title="Deportes",ESPN 2 HD CENTRAL
+http://104.250.145.76/livehttpplay?channel_id=23339
+
+#EXTINF:-1 tvg-name="BABY FIRTS HD" group-title="Infantil",BABY FIRTS HD
+http://104.250.128.34/livehttpplay?channel_id=23509
+
+#EXTINF:-1 tvg-name="CANAL 13 CHILE HD" group-title="General",CANAL 13 CHILE HD
+http://104.250.128.34/livehttpplay?channel_id=23619
+
+#EXTINF:-1 tvg-name="Bolivia TV HD" group-title="General",Bolivia TV HD
+http://104.250.128.34/livehttpplay?channel_id=23604
+
+#EXTINF:-1 tvg-name="GOLDEN PLUS MX HD" group-title="Peliculas",GOLDEN PLUS MX HD
+http://104.250.128.34/livehttpplay?channel_id=23623
+
+#EXTINF:-1 tvg-name="GOLDEN PREMIER HD" group-title="Peliculas",GOLDEN PREMIER HD
+http://104.250.128.34/livehttpplay?channel_id=23648
+
+#EXTINF:-1 tvg-name="Claro Sports 2 HD" group-title="Deportes",Claro Sports 2 HD
+http://104.250.128.34/livehttpplay?channel_id=23656
+
+#EXTINF:-1 tvg-name="TELEMETRO PAN" group-title="General",TELEMETRO PAN
+http://104.250.128.34/livehttpplay?channel_id=23658
+
+#EXTINF:-1 tvg-name="Bolivision HD" group-title="General",Bolivision HD
+http://104.250.128.34/livehttpplay?channel_id=23603
+
+#EXTINF:-1 tvg-name="ESPN 4 NOR HD" group-title="Deportes",ESPN 4 NOR HD
+http://104.250.128.34/livehttpplay?channel_id=23659
+
+#EXTINF:-1 tvg-name="CANAL 6 CR SD" group-title="General",CANAL 6 CR SD
+http://104.250.128.34/livehttpplay?channel_id=23663
+
+#EXTINF:-1 tvg-name="CABLE NOTICIAS HD" group-title="Noticias",CABLE NOTICIAS HD
+http://104.250.128.34/livehttpplay?channel_id=23704
+
+#EXTINF:-1 tvg-name="NTN 24 HORAS" group-title="Noticias",NTN 24 HORAS
+http://104.250.128.34/livehttpplay?channel_id=23705
+
+#EXTINF:-1 tvg-name="TELEMEDELLIN" group-title="General",TELEMEDELLIN
+http://104.250.128.34/livehttpplay?channel_id=23707
+
+#EXTINF:-1 tvg-name="RT RUSIA TODAY HD" group-title="Noticias",RT RUSIA TODAY HD
+http://104.250.145.6/livehttpplay?channel_id=16500
+
+#EXTINF:-1 tvg-name="UROCHANNEL HD" group-title="General",UROCHANNEL HD
+http://104.250.145.6/livehttpplay?channel_id=16502
+
+#EXTINF:-1 tvg-name="ON DIRECTV HD" group-title="General",ON DIRECTV HD
+http://104.250.128.34/livehttpplay?channel_id=23544
+
+#EXTINF:-1 tvg-name="A3S SERIES HD" group-title="Peliculas",A3S SERIES HD
+http://104.250.145.76/livehttpplay?channel_id=23310
+
+#EXTINF:-1 tvg-name="Discovery Kids HD" group-title="Infantil",Discovery Kids HD
+http://104.250.145.76/livehttpplay?channel_id=23329
+
+#EXTINF:-1 tvg-name="Cartoonito HD" group-title="Infantil",Cartoonito HD
+http://104.250.145.76/livehttpplay?channel_id=23331
+
+#EXTINF:-1 tvg-name="TVC DEPORTES 2 HD" group-title="Deportes",TVC DEPORTES 2 HD
+http://104.250.145.6/livehttpplay?channel_id=23235
+
+#EXTINF:-1 tvg-name="DISNEY JUNIOR" group-title="Infantil",DISNEY JUNIOR
+http://104.250.145.76/livehttpplay?channel_id=23327
+
+#EXTINF:-1 tvg-name="TYC SPORTS HD" group-title="Deportes",TYC SPORTS HD
+http://104.250.145.76/livehttpplay?channel_id=23337
+
+#EXTINF:-1 tvg-name="A MÁS GUATEMALA" group-title="General",A MÁS GUATEMALA
+http://104.250.145.6/livehttpplay?channel_id=23227
+
+#EXTINF:-1 tvg-name="AZTECA GUATEMALA" group-title="General",AZTECA GUATEMALA
+http://104.250.145.6/livehttpplay?channel_id=23226
+
+#EXTINF:-1 tvg-name="DISNEY CHANNEL HD" group-title="Infantil",DISNEY CHANNEL HD
+http://104.250.145.76/livehttpplay?channel_id=23326
+
+#EXTINF:-1 tvg-name="FILM&ARTS SD" group-title="Peliculas",FILM&ARTS SD
+http://104.250.145.6/livehttpplay?channel_id=23243
+
+#EXTINF:-1 tvg-name="GO TV SD HONDURAS" group-title="General",GO TV SD HONDURAS
+http://104.250.145.6/livehttpplay?channel_id=23246
+
+#EXTINF:-1 tvg-name="DISCOVERY KIDS HD" group-title="Infantil",DISCOVERY KIDS HD
+http://104.250.128.34/livehttpplay?channel_id=23507
+
+#EXTINF:-1 tvg-name="PARAMOUNT HD" group-title="Peliculas",PARAMOUNT HD
+http://104.250.145.6/livehttpplay?channel_id=16557
+
+#EXTINF:-1 tvg-name="NICK MUSIC SD" group-title="Infantil",NICK MUSIC SD
+http://104.250.145.6/livehttpplay?channel_id=16555
+
+#EXTINF:-1 tvg-name="MEXICANAL HD" group-title="General",MEXICANAL HD
+http://104.250.145.6/livehttpplay?channel_id=23258
+
+#EXTINF:-1 tvg-name="BLOOMBERG HD" group-title="Noticias",BLOOMBERG HD
+http://104.250.145.6/livehttpplay?channel_id=16530
+
+#EXTINF:-1 tvg-name="ESPN 3 BO HD" group-title="Deportes",ESPN 3 BO HD
+http://104.250.128.34/livehttpplay?channel_id=23625
+
+#EXTINF:-1 tvg-name="ESPN 4 BO HD" group-title="Deportes",ESPN 4 BO HD
+http://104.250.128.34/livehttpplay?channel_id=23620
+
+#EXTINF:-1 tvg-name="ESPN 2 BO HD" group-title="Deportes",ESPN 2 BO HD
+http://104.250.128.34/livehttpplay?channel_id=23628
+
+#EXTINF:-1 tvg-name="TELEMICRO HD" group-title="General",TELEMICRO HD
+http://104.250.145.6/livehttpplay?channel_id=23259
+
+#EXTINF:-1 tvg-name="TLNOVELAS HD" group-title="General",TLNOVELAS HD
+http://104.250.128.34/livehttpplay?channel_id=23624
+
+#EXTINF:-1 tvg-name="FOXSPORTS HD" group-title="Deportes",FOXSPORTS HD
+http://104.250.145.6/livehttpplay?channel_id=23248
+
+#EXTINF:-1 tvg-name="PASIONES SD" group-title="General",PASIONES SD
+http://104.250.145.6/livehttpplay?channel_id=23239
+
+#EXTINF:-1 tvg-name="PANAMERICANA" group-title="General",PANAMERICANA
+http://104.250.145.6/livehttpplay?channel_id=23237
+
+#EXTINF:-1 tvg-name="CANAL 6 COSTA RICA" group-title="General",CANAL 6 COSTA RICA
+http://104.250.145.6/livehttpplay?channel_id=16538
+
+#EXTINF:-1 tvg-name="TIGO SPORTS" group-title="Deportes",TIGO SPORTS
+http://104.250.145.6/livehttpplay?channel_id=16505
+
+#EXTINF:-1 tvg-name="SPORTSMAX HD" group-title="Deportes",SPORTSMAX HD
+http://104.250.145.6/livehttpplay?channel_id=16513
+
+#EXTINF:-1 tvg-name="AMÉRICA SPORTS HD" group-title="Deportes",AMÉRICA SPORTS HD
+http://104.250.145.6/livehttpplay?channel_id=16523
+
+#EXTINF:-1 tvg-name="CANAL 9 NICARAGUA" group-title="General",CANAL 9 NICARAGUA
+http://104.250.145.6/livehttpplay?channel_id=16534
+
+#EXTINF:-1 tvg-name="CANAL 2 NICARAGUA" group-title="General",CANAL 2 NICARAGUA
+http://104.250.145.6/livehttpplay?channel_id=16535
+
+#EXTINF:-1 tvg-name="CANAL 4 COSTA RICA" group-title="General",CANAL 4 COSTA RICA
+http://104.250.145.6/livehttpplay?channel_id=16537
+
+#EXTINF:-1 tvg-name="VENEVISION PLUS HD" group-title="General",VENEVISION PLUS HD
+http://104.250.128.34/livehttpplay?channel_id=23727
+
+#EXTINF:-1 tvg-name="SONY CINE HD" group-title="Peliculas",SONY CINE HD
+http://104.250.145.6/livehttpplay?channel_id=23204
+
+#EXTINF:-1 tvg-name="PLATINO 2 HD" group-title="General",PLATINO 2 HD
+http://104.250.145.6/livehttpplay?channel_id=23232
+
+#EXTINF:-1 tvg-name="TELERITMO HD" group-title="General",TELERITMO HD
+http://104.250.145.6/livehttpplay?channel_id=23221
+
+#EXTINF:-1 tvg-name="MULTIMEDIOS MTY HD" group-title="General",MULTIMEDIOS MTY HD
+http://104.250.145.6/livehttpplay?channel_id=23217
+
+#EXTINF:-1 tvg-name="TV CHILE HD" group-title="General",TV CHILE HD
+http://104.250.145.6/livehttpplay?channel_id=16561
+
+#EXTINF:-1 tvg-name="ESTRELLAS HD" group-title="General",ESTRELLAS HD
+http://104.250.145.76/livehttpplay?channel_id=23301
+
+#EXTINF:-1 tvg-name="CNN CHILE HD" group-title="Noticias",CNN CHILE HD
+http://104.250.145.6/livehttpplay?channel_id=16563
+
+#EXTINF:-1 tvg-name="OROMAR TV SD" group-title="General",OROMAR TV SD
+http://104.250.145.6/livehttpplay?channel_id=23236
+
+#EXTINF:-1 tvg-name="TNT SPORTS CHILE HD" group-title="Deportes",TNT SPORTS CHILE HD
+http://104.250.128.34/livehttpplay?channel_id=23558
+
+#EXTINF:-1 tvg-name="AZTECA 7 HD" group-title="General",AZTECA 7 HD
+http://104.250.145.76/livehttpplay?channel_id=23304
+
+#EXTINF:-1 tvg-name="MTV LIVE HD" group-title="General",MTV LIVE HD
+http://104.250.145.76/livehttpplay?channel_id=23325
+
+#EXTINF:-1 tvg-name="FilmArts HD" group-title="Peliculas",FilmArts HD
+http://104.250.145.76/livehttpplay?channel_id=23353
+
+#EXTINF:-1 tvg-name="Studio Universal HD" group-title="Peliculas",Studio Universal HD
+http://104.250.145.76/livehttpplay?channel_id=23354
+
+#EXTINF:-1 tvg-name="HBO PLUS HD" group-title="Peliculas",HBO PLUS HD
+http://104.250.145.76/livehttpplay?channel_id=23359
+
+#EXTINF:-1 tvg-name="SEÑAL COLOMBIA HD" group-title="General",SEÑAL COLOMBIA HD
+http://104.250.128.34/livehttpplay?channel_id=23510
+
+#EXTINF:-1 tvg-name="CANAL 1 HD COLOMBIA" group-title="General",CANAL 1 HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23512
+
+#EXTINF:-1 tvg-name="CARACOL HD COLOMBIA" group-title="General",CARACOL HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23513
+
+#EXTINF:-1 tvg-name="UNIVERSAL CINEMA HD" group-title="Peliculas",UNIVERSAL CINEMA HD
+http://104.250.128.34/livehttpplay?channel_id=23521
+
+#EXTINF:-1 tvg-name="24 HORAS HD (CHILE)" group-title="Noticias",24 HORAS HD (CHILE)
+http://104.250.128.34/livehttpplay?channel_id=23526
+
+#EXTINF:-1 tvg-name="UNIVERSAL COMEDY HD" group-title="Peliculas",UNIVERSAL COMEDY HD
+http://104.250.128.34/livehttpplay?channel_id=23550
+
+#EXTINF:-1 tvg-name="GOL PERU HD" group-title="Deportes",GOL PERU HD
+http://104.250.128.34/livehttpplay?channel_id=23554
+
+#EXTINF:-1 tvg-name="FOX SPORTS CHILE HD" group-title="Deportes",FOX SPORTS CHILE HD
+http://104.250.128.34/livehttpplay?channel_id=23559
+
+#EXTINF:-1 tvg-name="TIGO SPORTS 1 BO HD" group-title="Deportes",TIGO SPORTS 1 BO HD
+http://104.250.128.34/livehttpplay?channel_id=23600
+
+#EXTINF:-1 tvg-name="TV CULTURAS" group-title="General",TV CULTURAS
+http://104.250.128.34/livehttpplay?channel_id=23621
+
+#EXTINF:-1 tvg-name="GOLDEN PREMIER 2 HD" group-title="Peliculas",GOLDEN PREMIER 2 HD
+http://104.250.128.34/livehttpplay?channel_id=23649
+
+#EXTINF:-1 tvg-name="UNIVERSAL CINEMA HD" group-title="Peliculas",UNIVERSAL CINEMA HD
+http://104.250.128.34/livehttpplay?channel_id=23651
+
+#EXTINF:-1 tvg-name="UNIVERSAL COMEDY HD" group-title="Peliculas",UNIVERSAL COMEDY HD
+http://104.250.128.34/livehttpplay?channel_id=23652
+
+#EXTINF:-1 tvg-name="MAGAZINE SD" group-title="General",MAGAZINE SD
+http://104.250.145.6/livehttpplay?channel_id=16518
+
+#EXTINF:-1 tvg-name="TNT MÉXICO" group-title="Peliculas",TNT MÉXICO
+http://104.250.145.6/livehttpplay?channel_id=16544
+
+#EXTINF:-1 tvg-name="TNT SERIES MÉXICO" group-title="Peliculas",TNT SERIES MÉXICO
+http://104.250.145.6/livehttpplay?channel_id=16549
+
+#EXTINF:-1 tvg-name="TNT SERIES COLOMBIA" group-title="Peliculas",TNT SERIES COLOMBIA
+http://104.250.145.6/livehttpplay?channel_id=16550
+
+#EXTINF:-1 tvg-name="HOT CHOICE" group-title="General",HOT CHOICE
+http://104.250.145.6/livehttpplay?channel_id=23210
+
+#EXTINF:-1 tvg-name="CONCERT CHANNEL HD" group-title="General",CONCERT CHANNEL HD
+http://104.250.145.6/livehttpplay?channel_id=23222
+
+#EXTINF:-1 tvg-name="PLATINO HD" group-title="General",PLATINO HD
+http://104.250.145.6/livehttpplay?channel_id=23231
+
+#EXTINF:-1 tvg-name="MAYA TV SD HONDURAS" group-title="General",MAYA TV SD HONDURAS
+http://104.250.145.6/livehttpplay?channel_id=23245
+
+#EXTINF:-1 tvg-name="KANAL DRAMA USA HD" group-title="General",KANAL DRAMA USA HD
+http://104.250.145.6/livehttpplay?channel_id=23261
+
+#EXTINF:-1 tvg-name="AYM SPORTS" group-title="Deportes",AYM SPORTS
+http://104.250.145.6/livehttpplay?channel_id=23263
+
+#EXTINF:-1 tvg-name="GOURMET HD" group-title="General",GOURMET HD
+http://104.250.145.76/livehttpplay?channel_id=23320
+
+#EXTINF:-1 tvg-name="Hola TV HD" group-title="General",Hola TV HD
+http://104.250.145.76/livehttpplay?channel_id=23321
+
+#EXTINF:-1 tvg-name="Discovery Theater HD" group-title="Documentales",Discovery Theater HD
+http://104.250.145.76/livehttpplay?channel_id=23333
+
+#EXTINF:-1 tvg-name="Cinemax HD" group-title="Peliculas",Cinemax HD
+http://104.250.145.76/livehttpplay?channel_id=23350
+
+#EXTINF:-1 tvg-name="CINECANAL CENTRAL HD" group-title="Peliculas",CINECANAL CENTRAL HD
+http://104.250.145.76/livehttpplay?channel_id=23352
+
+#EXTINF:-1 tvg-name="PARAMOINT CHANNEL HD" group-title="Peliculas",PARAMOINT CHANNEL HD
+http://104.250.145.76/livehttpplay?channel_id=23355
+
+#EXTINF:-1 tvg-name="HBO POP HD" group-title="Peliculas",HBO POP HD
+http://104.250.145.76/livehttpplay?channel_id=23362
+
+#EXTINF:-1 tvg-name="UNIVERSAL REALITY HD" group-title="General",UNIVERSAL REALITY HD
+http://104.250.128.34/livehttpplay?channel_id=23520
+
+#EXTINF:-1 tvg-name="UNIVERSAL PREMIER HD" group-title="General",UNIVERSAL PREMIER HD
+http://104.250.128.34/livehttpplay?channel_id=23522
+
+#EXTINF:-1 tvg-name="CITY TV SD" group-title="General",CITY TV SD
+http://104.250.128.34/livehttpplay?channel_id=23527
+
+#EXTINF:-1 tvg-name="NICK JR HD" group-title="Infantil",NICK JR HD
+http://104.250.128.34/livehttpplay?channel_id=23529
+
+#EXTINF:-1 tvg-name="TC ECUADOR" group-title="General",TC ECUADOR
+http://104.250.128.34/livehttpplay?channel_id=23541
+
+#EXTINF:-1 tvg-name="UNIVERTSAL CRIMEN HD" group-title="General",UNIVERTSAL CRIMEN HD
+http://104.250.128.34/livehttpplay?channel_id=23551
+
+#EXTINF:-1 tvg-name="MEGA TV HD" group-title="General",MEGA TV HD
+http://104.250.128.34/livehttpplay?channel_id=23563
+
+#EXTINF:-1 tvg-name="RED UNO HD" group-title="General",RED UNO HD
+http://104.250.128.34/livehttpplay?channel_id=23622
+
+#EXTINF:-1 tvg-name="FUTV CR HD" group-title="Deportes",FUTV CR HD
+http://104.250.128.34/livehttpplay?channel_id=23646
+
+#EXTINF:-1 tvg-name="URONEWS HD" group-title="Noticias",URONEWS HD
+http://104.250.145.6/livehttpplay?channel_id=16501
+
+#EXTINF:-1 tvg-name="TELESUR HD" group-title="Noticias",TELESUR HD
+http://104.250.145.6/livehttpplay?channel_id=16529
+
+#EXTINF:-1 tvg-name="CANAL 11 COSTA RICA" group-title="General",CANAL 11 COSTA RICA
+http://104.250.145.6/livehttpplay?channel_id=16539
+
+#EXTINF:-1 tvg-name="CARTOONITO" group-title="Infantil",CARTOONITO
+http://104.250.145.6/livehttpplay?channel_id=16547
+
+#EXTINF:-1 tvg-name="MTV 00s HD" group-title="General",MTV 00s HD
+http://104.250.145.6/livehttpplay?channel_id=16560
+
+#EXTINF:-1 tvg-name="THIS TV SD" group-title="General",THIS TV SD
+http://104.250.145.6/livehttpplay?channel_id=23203
+
+#EXTINF:-1 tvg-name="OVATION HD" group-title="General",OVATION HD
+http://104.250.145.6/livehttpplay?channel_id=23206
+
+#EXTINF:-1 tvg-name="CRIME INVESTIGATION" group-title="Documentales",CRIME INVESTIGATION
+http://104.250.145.6/livehttpplay?channel_id=23212
+
+#EXTINF:-1 tvg-name="MILENIO HD" group-title="Noticias",MILENIO HD
+http://104.250.145.6/livehttpplay?channel_id=23220
+
+#EXTINF:-1 tvg-name="VIDEOROLA" group-title="General",VIDEOROLA
+http://104.250.145.6/livehttpplay?channel_id=23230
+
+#EXTINF:-1 tvg-name="PÁNICO HD" group-title="General",PÁNICO HD
+http://104.250.145.6/livehttpplay?channel_id=23233
+
+#EXTINF:-1 tvg-name="MASCHIC SD" group-title="General",MASCHIC SD
+http://104.250.145.6/livehttpplay?channel_id=23242
+
+#EXTINF:-1 tvg-name="GOURMET SD" group-title="General",GOURMET SD
+http://104.250.145.6/livehttpplay?channel_id=23244
+
+#EXTINF:-1 tvg-name="FOXSPORTS PREMIUM HD" group-title="Deportes",FOXSPORTS PREMIUM HD
+http://104.250.145.6/livehttpplay?channel_id=23251
+
+#EXTINF:-1 tvg-name="HOLA TV HD" group-title="General",HOLA TV HD
+http://104.250.145.6/livehttpplay?channel_id=23252
+
+#EXTINF:-1 tvg-name="A3 CINE HD" group-title="Peliculas",A3 CINE HD
+http://104.250.145.6/livehttpplay?channel_id=23253
+
+#EXTINF:-1 tvg-name="KANAL D HD" group-title="General",KANAL D HD
+http://104.250.145.6/livehttpplay?channel_id=23260
+
+#EXTINF:-1 tvg-name="LAS USA HD" group-title="General",LAS USA HD
+http://104.250.145.6/livehttpplay?channel_id=23262
+
+#EXTINF:-1 tvg-name="ESPN 3 HD" group-title="Deportes",ESPN 3 HD
+http://104.250.145.76/livehttpplay?channel_id=23344
+
+#EXTINF:-1 tvg-name="NETGEO HD" group-title="Documentales",NETGEO HD
+http://104.250.145.76/livehttpplay?channel_id=23334
+
+#EXTINF:-1 tvg-name="IMAGEN HD" group-title="General",IMAGEN HD
+http://104.250.145.76/livehttpplay?channel_id=23302
+
+#EXTINF:-1 tvg-name="CANAL5 HD" group-title="General",CANAL5 HD
+http://104.250.145.76/livehttpplay?channel_id=23303
+
+#EXTINF:-1 tvg-name="EUROPA HD" group-title="General",EUROPA HD
+http://104.250.128.34/livehttpplay?channel_id=23536
+
+#EXTINF:-1 tvg-name="LATINA HD" group-title="General",LATINA HD
+http://104.250.128.34/livehttpplay?channel_id=23562
+
+#EXTINF:-1 tvg-name="Unitel HD" group-title="General",Unitel HD
+http://104.250.128.34/livehttpplay?channel_id=23605
+
+#EXTINF:-1 tvg-name="PAT BO HD" group-title="General",PAT BO HD
+http://104.250.128.34/livehttpplay?channel_id=23626
+
+#EXTINF:-1 tvg-name="TD+ CR HD" group-title="Deportes",TD+ CR HD
+http://104.250.128.34/livehttpplay?channel_id=23662
+
+#EXTINF:-1 tvg-name="TELE CAFE" group-title="General",TELE CAFE
+http://104.250.128.34/livehttpplay?channel_id=23708
+
+#EXTINF:-1 tvg-name="ZOOMOO HD" group-title="Infantil",ZOOMOO HD
+http://104.250.145.6/livehttpplay?channel_id=16516
+
+#EXTINF:-1 tvg-name="METRO SD" group-title="General",METRO SD
+http://104.250.145.6/livehttpplay?channel_id=16517
+
+#EXTINF:-1 tvg-name="CANAL (a)" group-title="General",CANAL (a)
+http://104.250.145.6/livehttpplay?channel_id=16520
+
+#EXTINF:-1 tvg-name="VOLVER HD" group-title="General",VOLVER HD
+http://104.250.145.6/livehttpplay?channel_id=16521
+
+#EXTINF:-1 tvg-name="EL TRECE NACIONAL HD" group-title="General",EL TRECE NACIONAL HD
+http://104.250.145.6/livehttpplay?channel_id=16528
+
+#EXTINF:-1 tvg-name="TELEFE HD" group-title="General",TELEFE HD
+http://104.250.145.6/livehttpplay?channel_id=16558
+
+#EXTINF:-1 tvg-name="HISTORY USA ESPAÑOL" group-title="Documentales",HISTORY USA ESPAÑOL
+http://104.250.145.6/livehttpplay?channel_id=23211
+
+#EXTINF:-1 tvg-name="FANTASY SPORTS USA HD" group-title="Deportes",FANTASY SPORTS USA HD
+http://104.250.145.6/livehttpplay?channel_id=23214
+
+#EXTINF:-1 tvg-name="MULTIMEDIOS CD MEXICO" group-title="General",MULTIMEDIOS CD MEXICO
+http://104.250.145.6/livehttpplay?channel_id=23216
+
+#EXTINF:-1 tvg-name="GAMAVISION SD ECUADOR" group-title="General",GAMAVISION SD ECUADOR
+http://104.250.145.6/livehttpplay?channel_id=23224
+
+#EXTINF:-1 tvg-name="TV AZTECA HONDURAS HD" group-title="General",TV AZTECA HONDURAS HD
+http://104.250.145.6/livehttpplay?channel_id=23228
+
+#EXTINF:-1 tvg-name="FREETV HE" group-title="General",FREETV HE
+http://104.250.145.6/livehttpplay?channel_id=23238
+
+#EXTINF:-1 tvg-name="BBC NEWS" group-title="Noticias",BBC NEWS
+http://104.250.145.6/livehttpplay?channel_id=16531
+
+#EXTINF:-1 tvg-name="TNT SPORTS 2 CHILE HD" group-title="Deportes",TNT SPORTS 2 CHILE HD
+http://104.250.145.6/livehttpplay?channel_id=16542
+
+#EXTINF:-1 tvg-name="HBO 2 HD" group-title="Peliculas",HBO 2 HD
+http://104.250.145.76/livehttpplay?channel_id=23357
+
+#EXTINF:-1 tvg-name="TNT SERIES HD COLOMBIA" group-title="Peliculas",TNT SERIES HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23502
+
+#EXTINF:-1 tvg-name="TELECARIBE HD COLOMBIA" group-title="General",TELECARIBE HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23534
+
+#EXTINF:-1 tvg-name="WIN SPORTS PREMIUM COL" group-title="Deportes",WIN SPORTS PREMIUM COL
+http://104.250.128.34/livehttpplay?channel_id=23542
+
+#EXTINF:-1 tvg-name="Tigo sports costa rica" group-title="Deportes",Tigo sports costa rica
+http://104.250.128.34/livehttpplay?channel_id=23549
+
+#EXTINF:-1 tvg-name="TIGO SPORTS HD PANAMÁ" group-title="Deportes",TIGO SPORTS HD PANAMÁ
+http://104.250.128.34/livehttpplay?channel_id=23726
+
+#EXTINF:-1 tvg-name="RURAL HD" group-title="General",RURAL HD
+http://104.250.145.6/livehttpplay?channel_id=16519
+
+#EXTINF:-1 tvg-name="TNT SPORTS 3 CHILE HD" group-title="Deportes",TNT SPORTS 3 CHILE HD
+http://104.250.145.6/livehttpplay?channel_id=16543
+
+#EXTINF:-1 tvg-name="GLITZ SD" group-title="General",GLITZ SD
+http://104.250.145.6/livehttpplay?channel_id=16548
+
+#EXTINF:-1 tvg-name="Baby TV" group-title="Infantil",Baby TV
+http://104.250.145.76/livehttpplay?channel_id=23330
+
+#EXTINF:-1 tvg-name="GOLF HD" group-title="Deportes",GOLF HD
+http://104.250.145.76/livehttpplay?channel_id=23343
+
+#EXTINF:-1 tvg-name="NICK HD" group-title="Infantil",NICK HD
+http://104.250.128.34/livehttpplay?channel_id=23501
+
+#EXTINF:-1 tvg-name="ESPN 2 LATIONAMERICA HD" group-title="Deportes",ESPN 2 LATIONAMERICA HD
+http://104.250.128.34/livehttpplay?channel_id=23511
+
+#EXTINF:-1 tvg-name="TELEAMAZONAS HD ECUADOR" group-title="General",TELEAMAZONAS HD ECUADOR
+http://104.250.128.34/livehttpplay?channel_id=23525
+
+#EXTINF:-1 tvg-name="DIRECTV SPORTS FIGHT HD" group-title="Deportes",DIRECTV SPORTS FIGHT HD
+http://104.250.128.34/livehttpplay?channel_id=23540
+
+#EXTINF:-1 tvg-name="HGTV HD" group-title="General",HGTV HD
+http://104.250.128.34/livehttpplay?channel_id=23547
+
+#EXTINF:-1 tvg-name="Mega HD" group-title="General",Mega HD
+http://104.250.128.34/livehttpplay?channel_id=23618
+
+#EXTINF:-1 tvg-name="TV AGRO" group-title="General",TV AGRO
+http://104.250.128.34/livehttpplay?channel_id=23706
+
+#EXTINF:-1 tvg-name="TIGO SPORTS HD BOLIVIA" group-title="Deportes",TIGO SPORTS HD BOLIVIA
+http://104.250.128.34/livehttpplay?channel_id=23725
+
+#EXTINF:-1 tvg-name="MTV 80S" group-title="General",MTV 80S
+http://104.250.128.34/livehttpplay?channel_id=23728
+
+#EXTINF:-1 tvg-name="CLEO HD" group-title="General",CLEO HD
+http://104.250.145.6/livehttpplay?channel_id=23200
+
+#EXTINF:-1 tvg-name="AMC HD" group-title="Peliculas",AMC HD
+http://104.250.145.76/livehttpplay?channel_id=23309
+
+#EXTINF:-1 tvg-name="MTV HD" group-title="General",MTV HD
+http://104.250.145.76/livehttpplay?channel_id=23324
+
+#EXTINF:-1 tvg-name="DHE HD" group-title="General",DHE HD
+http://104.250.128.34/livehttpplay?channel_id=23504
+
+#EXTINF:-1 tvg-name="TELEPACIFICO HD COLOMBIA" group-title="General",TELEPACIFICO HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23533
+
+#EXTINF:-1 tvg-name="CHV HD" group-title="General",CHV HD
+http://104.250.128.34/livehttpplay?channel_id=23617
+
+#EXTINF:-1 tvg-name="TV HD" group-title="General",TV HD
+http://104.250.145.6/livehttpplay?channel_id=16504
+
+#EXTINF:-1 tvg-name="AMC SD" group-title="Peliculas",AMC SD
+http://104.250.145.6/livehttpplay?channel_id=23241
+
+#EXTINF:-1 tvg-name="AE HD" group-title="General",AE HD
+http://104.250.145.76/livehttpplay?channel_id=23315
+
+#EXTINF:-1 tvg-name="E! HD" group-title="General",E! HD
+http://104.250.145.76/livehttpplay?channel_id=23322
+
+#EXTINF:-1 tvg-name="TELEANTIOQUIA HD COLOMBIA" group-title="General",TELEANTIOQUIA HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23532
+
+#EXTINF:-1 tvg-name="MOVISTAR DEPORTES PERU HD" group-title="Deportes",MOVISTAR DEPORTES PERU HD
+http://104.250.128.34/livehttpplay?channel_id=23552
+
+#EXTINF:-1 tvg-name="MULTIMEDIOS COSTA RICA HD" group-title="General",MULTIMEDIOS COSTA RICA HD
+http://104.250.145.6/livehttpplay?channel_id=23219
+
+#EXTINF:-1 tvg-name="EL TRECE INTERNACIONAL HD" group-title="General",EL TRECE INTERNACIONAL HD
+http://104.250.145.6/livehttpplay?channel_id=16527
+
+#EXTINF:-1 tvg-name="NICK JR LATÍN AMÉRICA SD" group-title="Infantil",NICK JR LATÍN AMÉRICA SD
+http://104.250.145.6/livehttpplay?channel_id=16553
+
+#EXTINF:-1 tvg-name="DIRECTV SPORTS2 HD COLOMBIA" group-title="Deportes",DIRECTV SPORTS2 HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23538
+
+#EXTINF:-1 tvg-name="UNIVERSAL CHANEL HD CENTRAL" group-title="Peliculas",UNIVERSAL CHANEL HD CENTRAL
+http://104.250.145.76/livehttpplay?channel_id=23306
+
+#EXTINF:-1 tvg-name="TELETICA CANAL 7 COSTA RICA" group-title="General",TELETICA CANAL 7 COSTA RICA
+http://104.250.128.34/livehttpplay?channel_id=23519
+
+#EXTINF:-1 tvg-name="DIRECTV SPORTS+ HD COLOMBIA" group-title="Deportes",DIRECTV SPORTS+ HD COLOMBIA
+http://104.250.128.34/livehttpplay?channel_id=23539
+
+#EXTINF:-1 tvg-name="ATB" group-title="General",ATB
+http://104.250.128.34/livehttpplay?channel_id=23607
+
+#EXTINF:-1 tvg-name="TyC SPORTS LATINOAMÉRICA HD" group-title="Deportes",TyC SPORTS LATINOAMÉRICA HD
+http://104.250.145.6/livehttpplay?channel_id=16524
