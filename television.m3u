@@ -2,6 +2,12 @@
 
 # --- SECCIÓN ARGENTINA ---
 
+#EXTINF:-1 tvg-name="EL TRECE NACIONAL HD" group-title="Argentina",EL TRECE NACIONAL HD
+http://104.250.145.6/livehttpplay?channel_id=16528
+
+#EXTINF:-1 tvg-name="TELEFE HD" group-title="Argentina",TELEFE HD
+http://104.250.145.6/livehttpplay?channel_id=16558
+
 #EXTINF:-1 tvg-name="AR TNT SPORTS ARG." group-title="Argentina",AR TNT SPORTS ARG.
 http://104.250.145.6/livehttpplay?channel_id=16512
 
@@ -687,12 +693,6 @@ http://104.250.145.6/livehttpplay?channel_id=16520
 
 #EXTINF:-1 tvg-name="VOLVER HD" group-title="General",VOLVER HD
 http://104.250.145.6/livehttpplay?channel_id=16521
-
-#EXTINF:-1 tvg-name="EL TRECE NACIONAL HD" group-title="General",EL TRECE NACIONAL HD
-http://104.250.145.6/livehttpplay?channel_id=16528
-
-#EXTINF:-1 tvg-name="TELEFE HD" group-title="General",TELEFE HD
-http://104.250.145.6/livehttpplay?channel_id=16558
 
 #EXTINF:-1 tvg-name="HISTORY USA ESPAÑOL" group-title="Documentales",HISTORY USA ESPAÑOL
 http://104.250.145.6/livehttpplay?channel_id=23211
